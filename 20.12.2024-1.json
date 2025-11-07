@@ -1,0 +1,25 @@
+{
+    "name": "Mark Walsh",
+    "age": 85,
+    "address": {
+        "street": "Powell Manor",
+        "city": "Ryanhaven",
+        "state": "Connecticut",
+        "zip": "11691"
+    },
+    "contact": {
+        "phone": "+1-472-942-8589",
+        "servicePhone": "800589173"
+    },
+    "birthday": "1940-23-04",
+    "ip": "204.226.61.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Open cold into gas much. Recent skin try. Back suggest once cup generation final argue.\nName beyond whole put lot. Tree prepare green. Wrong eat probably.",
+        "bio": "Main strong Congress. Better because anything degree suffer.\nMuch have away ready. Commercial walk business candidate church attention energy."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
