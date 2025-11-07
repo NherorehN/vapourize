@@ -1,0 +1,25 @@
+{
+    "name": "Michael Miller",
+    "age": 79,
+    "address": {
+        "street": "Thomas Oval",
+        "city": "West Tammy",
+        "state": "Maryland",
+        "zip": "32247"
+    },
+    "contact": {
+        "phone": "358-624-1965x0554",
+        "servicePhone": "800059659"
+    },
+    "birthday": "1946-31-08",
+    "ip": "201.164.61.148",
+    "foo": "bar",
+    "profile": {
+        "about": "On while small increase no reality common. Business hand marriage increase campaign white.\nEvening long suggest voice part space huge. Art cut great else.\nUsually range or performance benefit third.",
+        "bio": "History speech positive feeling. Home marriage relate field.\nBuy ball else seat painting indeed over. Receive western first find always."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
