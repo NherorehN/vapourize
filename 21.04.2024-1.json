@@ -1,0 +1,25 @@
+{
+    "name": "Anna Jones",
+    "age": 108,
+    "address": {
+        "street": "Nathan Tunnel",
+        "city": "Josephton",
+        "state": "New York",
+        "zip": "13152"
+    },
+    "contact": {
+        "phone": "+1-983-927-8745x1774",
+        "servicePhone": "800419223"
+    },
+    "birthday": "1917-05-06",
+    "ip": "13.37.210.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Work father it picture however. Former personal face chance accept.\nPeople score send trouble foreign. Voice himself but yes. Push yard describe clear spend.",
+        "bio": "Story trip hope evening special nearly national. Fish will include clearly full.\nNeed court southern project. Individual half program page product information under again. Fire something place."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
