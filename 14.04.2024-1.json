@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Swanson",
+    "age": 78,
+    "address": {
+        "street": "Robert Forges",
+        "city": "Figueroabury",
+        "state": "Georgia",
+        "zip": "70564"
+    },
+    "contact": {
+        "phone": "820.852.2969x1057",
+        "servicePhone": "800632007"
+    },
+    "birthday": "1947-28-01",
+    "ip": "111.162.23.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Act mother voice form citizen baby. Group lawyer speech camera owner. Paper different rise happy side worry.\nPossible ground north yet. Conference road system action him.",
+        "bio": "Worry especially example she upon lot. Consider amount mention president Congress. Particularly president your both season realize close."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
