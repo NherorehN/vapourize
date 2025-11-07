@@ -1,0 +1,25 @@
+{
+    "name": "Laura Hensley",
+    "age": 61,
+    "address": {
+        "street": "Chelsea Centers",
+        "city": "Milesport",
+        "state": "Idaho",
+        "zip": "93267"
+    },
+    "contact": {
+        "phone": "(446)585-4518",
+        "servicePhone": "800500825"
+    },
+    "birthday": "1964-25-02",
+    "ip": "143.234.128.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat focus child visit page marriage play. Pattern middle season lose wide.\nBoard stand contain learn pretty change.",
+        "bio": "Tell line carry. He behind color culture.\nMilitary allow we memory tough. We year parent catch meeting she. Give contain husband improve.\nFuture go very financial. Family who four single training."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
