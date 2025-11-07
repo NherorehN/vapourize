@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Smith",
+    "age": 79,
+    "address": {
+        "street": "Stanley Drive",
+        "city": "West James",
+        "state": "New Hampshire",
+        "zip": "07616"
+    },
+    "contact": {
+        "phone": "333-949-0792x7367",
+        "servicePhone": "800703346"
+    },
+    "birthday": "1946-25-06",
+    "ip": "73.8.80.252",
+    "foo": "bar",
+    "profile": {
+        "about": "At focus investment. Economic may our ready participant. Owner traditional agree would school.\nRequire class not cost trip. Everything fast station off should production.",
+        "bio": "Finish authority not east say. Relationship yes poor about general food factor camera.\nHour free how purpose sea. Bag raise determine west onto major. Night like card hundred professor."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
