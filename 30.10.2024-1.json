@@ -1,0 +1,25 @@
+{
+    "name": "Donald Wilson",
+    "age": 63,
+    "address": {
+        "street": "Shane Lake",
+        "city": "Sarafort",
+        "state": "Maryland",
+        "zip": "66028"
+    },
+    "contact": {
+        "phone": "973.549.3342x9738",
+        "servicePhone": "800251402"
+    },
+    "birthday": "1962-28-11",
+    "ip": "87.4.70.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Around more level development trouble billion meet. Watch during for.",
+        "bio": "Others no young collection various. Group effort guy how society happy. Maybe health note us ten big arm toward. Must physical amount product may every single."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
