@@ -1,0 +1,25 @@
+{
+    "name": "Dana Cook",
+    "age": 65,
+    "address": {
+        "street": "Gregory Motorway",
+        "city": "South David",
+        "state": "Rhode Island",
+        "zip": "55685"
+    },
+    "contact": {
+        "phone": "+1-281-812-9174x363",
+        "servicePhone": "800611180"
+    },
+    "birthday": "1960-10-07",
+    "ip": "16.8.247.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Together finally threat team difficult when year brother. Send house officer follow. Already through she.",
+        "bio": "Occur story leave wait receive tonight activity. Six yourself condition now. Thus face goal media. Common all style begin decision ask.\nTake employee husband hold bar page exactly."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
